@@ -26,8 +26,8 @@ jobs:
       - name: Download Image and Audio from URL
         run: |
           mkdir -p temp output
-          curl -L "${{ inputs.image_url }}" -o temp/image.jpg
-          curl -L "${{ inputs.audio_url }}" -o temp/audio.mp3
+          curl -L "https://upos-bstar1-mirrorakam.akamaized.net/iupxcodeboss/tw/t8/n261209ad1ewm9j41eodxm2gjwb8t8tw-1-131210110000.m4s?e=ig8euxZM2rNcNbdlhoNvNC8BqJIzNbfqXBvEqxTEto8BTrNvN0GvT90W5JZMkX_YN0MvXg8gNEV4NC8xNEV4N03eN0B5tZlqNxTEto8BTrNvNeZVuJ10Kj_g2UB02J0mN0B5tZlqNCNEto8BTrNvNC7MTX502C8f2jmMQJ6mqF2fka1mqx6gqj0eN0B599M=&oi=2875264346&mid=0&uipk=5&deadline=1796834660&gen=playurlv3&os=akam&trid=016c3caaff6749d88d869c8ffbacaa02i&platform=pc&nbs=1&upsig=bdf9fbc6e3330161e69a19798cc9a7cf&uparams=e,oi,mid,uipk,deadline,gen,os,trid,platform,nbs&hdnts=exp=1796834660~hmac=24ba5fc00caebca71d17d944590419ea1f087d5c3cf9818002c40821ac2018ec&bvc=vod&orderid=0,2&logo=00000000&f=i_0_0" -o temp/image.jpg
+          curl -L "https://upos-bstar1-mirrorakam.akamaized.net/iupxcodeboss/tw/t8/n261209ad1ewm9j41eodxm2gjwb8t8tw-1-1c1301000022.m4s?e=ig8euxZM2rNcNbdlhoNvNC8BqJIzNbfqXBvEqxTEto8BTrNvN0GvT90W5JZMkX_YN0MvXg8gNEV4NC8xNEV4N03eN0B5tZlqNxTEto8BTrNvNeZVuJ10Kj_g2UB02J0mN0B5tZlqNCNEto8BTrNvNC7MTX502C8f2jmMQJ6mqF2fka1mqx6gqj0eN0B599M=&gen=playurlv3&oi=2875264346&trid=016c3caaff6749d88d869c8ffbacaa02i&mid=0&platform=pc&uipk=5&nbs=1&deadline=1796834660&os=akam&upsig=3f08a992c8890e5b2810d0c8484bff85&uparams=e,gen,oi,trid,mid,platform,uipk,nbs,deadline,os&hdnts=exp=1796834660~hmac=28d516b244649715dd5561ae24bc582a422ca251529e8c3d4f4d2c5cf16e5bf4&bvc=vod&orderid=0,2&logo=00000000&f=i_0_0" -o temp/audio.mp3
 
       - name: Merge to m3u8
         run: |
